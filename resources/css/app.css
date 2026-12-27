@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-surface font-body text-on-surface antialiased;
+    }
+
+    ::selection {
+        @apply bg-primary-container text-primary;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+
+    .material-symbols-outlined {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        overflow: hidden;
+        font-family: 'Material Symbols Outlined';
+        font-weight: normal;
+        font-style: normal;
+        font-size: inherit;
+        line-height: 1;
+        letter-spacing: normal;
+        text-transform: none;
+        white-space: nowrap;
+        word-wrap: normal;
+        direction: ltr;
+        vertical-align: middle;
+        flex-shrink: 0;
+        user-select: none;
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        -webkit-font-feature-settings: 'liga';
+        font-feature-settings: 'liga';
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+    }
+}
+
+@layer components {
+    .shell {
+        @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-page-margin;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-gutter-sm rounded bg-primary px-gutter-lg py-3 text-center font-body text-label-lg text-on-primary transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface active:opacity-90;
+    }
+
+    .btn-accent {
+        @apply inline-flex items-center justify-center gap-gutter-sm rounded bg-accent px-gutter-lg py-3 text-center font-body text-label-lg text-on-accent transition-colors duration-state-change ease-state-change hover:bg-on-accent-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface active:opacity-90;
+    }
+
+    .btn-outline {
+        @apply inline-flex items-center justify-center gap-gutter-sm rounded border border-outline-variant bg-surface-container-low px-gutter-lg py-3 text-center font-body text-label-lg text-primary transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface active:opacity-90;
+    }
+
+    .btn-icon {
+        @apply inline-flex h-10 w-10 items-center justify-center rounded-full border border-outline-variant bg-surface-container-low text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface;
+    }
+
+    .field {
+        @apply w-full rounded border border-outline-variant bg-surface-container-low px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary;
+    }
+
+    .field-icon {
+        @apply w-full rounded border border-outline-variant bg-surface-container-low py-2.5 pl-10 pr-gutter-md font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary;
+    }
+
+    .link-more {
+        @apply inline-flex items-center gap-gutter-xs font-body text-label-lg text-primary transition-colors duration-state-change hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface;
+    }
+
+    .eyebrow {
+        @apply font-body text-label-md uppercase tracking-widest text-accent;
+    }
+}
