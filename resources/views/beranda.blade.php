@@ -45,7 +45,7 @@
         </div>
 
         <div class="flex flex-col items-center lg:col-span-5">
-            <div class="relative w-full max-w-md" x-data="heroSlider({{ count($heroSlides) }})">
+            <div class="relative w-full max-w-md" x-data="heroSlider({{ max(count($heroSlides), 1) }})">
                 <div class="relative aspect-[3/4] overflow-hidden rounded-t-full border border-outline-variant bg-surface-container">
                     @foreach ($heroSlides as $i => $slide)
                         <div
@@ -60,7 +60,7 @@
                             x-transition:leave-end="opacity-0"
                         >
                             <img
-                                src="{{ asset($slide['gambar']) }}"
+                                src="{{ $slide['gambar'] }}"
                                 alt="{{ $slide['alt'] }}"
                                 class="h-full w-full object-cover"
                                 @if ($i === 0) loading="eager" @else loading="lazy" @endif
@@ -105,11 +105,12 @@
     </section>
 
     {{-- 2. Sambutan pimpinan --}}
+    @if ($sambutan)
     <section class="border-y border-outline-variant bg-surface-container py-section">
         <div class="mx-auto grid w-full max-w-5xl grid-cols-1 items-center gap-gutter-xl px-5 sm:px-8 lg:px-page-margin md:grid-cols-12">
             <div class="flex flex-col items-center gap-gutter-md md:col-span-4 md:items-start">
                 <div class="h-40 w-40 overflow-hidden rounded-full border border-outline-variant bg-surface-container-low sm:h-48 sm:w-48">
-                    <img src="{{ asset($sambutan['foto']) }}" alt="{{ $sambutan['nama'] }}" class="h-full w-full object-cover">
+                    <img src="{{ $sambutan['foto'] }}" alt="{{ $sambutan['nama'] }}" class="h-full w-full object-cover">
                 </div>
                 <div class="text-center md:text-left">
                     <p class="font-body text-title-md text-on-surface">{{ $sambutan['nama'] }}</p>
@@ -127,6 +128,7 @@
             </div>
         </div>
     </section>
+    @endif
 
     {{-- 3. Lowongan terbaru --}}
     <section class="shell py-section">
@@ -176,7 +178,11 @@
                     :tautan-url="route('berita.index')"
                 />
 
-                <x-card-berita :berita="$beritaUtama" varian="utama" />
+                @if ($beritaUtama)
+                    <x-card-berita :berita="$beritaUtama" varian="utama" />
+                @else
+                    <p class="font-body text-body-md text-on-surface-variant">Belum ada berita terbaru saat ini.</p>
+                @endif
 
                 <div class="grid grid-cols-1 gap-gutter-lg border-t border-outline-variant pt-gutter-lg md:grid-cols-2">
                     @foreach ($beritaPendamping as $item)
@@ -192,7 +198,7 @@
                 </div>
 
                 <ol class="relative ml-2 flex flex-col gap-gutter-xl border-l border-outline-variant pl-gutter-lg">
-                    @foreach ($pengumuman as $i => $info)
+                    @forelse ($pengumuman as $i => $info)
                         @php
                             $warnaTanggal = match ($i) {
                                 0 => 'text-accent',
@@ -211,7 +217,9 @@
                             <h3 class="mt-1 font-body text-title-md text-on-surface">{{ $info['judul'] }}</h3>
                             <p class="mt-1 font-body text-body-sm text-on-surface-variant">{{ $info['ringkasan'] }}</p>
                         </li>
-                    @endforeach
+                    @empty
+                        <li class="font-body text-body-sm text-on-surface-variant">Belum ada pengumuman terbaru.</li>
+                    @endforelse
                 </ol>
 
                 <a href="{{ route('pengumuman.index') }}" class="link-more">
@@ -232,7 +240,7 @@
                 :tautan-url="route('profil')"
             />
 
-            <div class="grid grid-cols-1 items-stretch gap-gutter-lg md:grid-cols-3">
+            <div class="grid grid-cols-1 items-stretch gap-gutter-lg md:grid-cols-{{ count($visiMisi) > 2 ? 3 : max(count($visiMisi), 1) }}">
                 @foreach ($visiMisi as $item)
                     <div class="flex h-full flex-col gap-gutter-md rounded-md border border-outline-variant bg-surface p-gutter-lg">
                         <span class="font-headline text-display-md-mobile leading-none tabular-nums sm:text-display-md {{ $loop->even ? 'text-accent' : 'text-primary' }}">{{ $item['nomor'] }}</span>
@@ -300,7 +308,7 @@
                 @foreach ($fasilitas as $item)
                     <figure class="flex flex-col gap-gutter-sm">
                         <div class="aspect-[4/3] overflow-hidden rounded-md border border-outline-variant bg-surface-container-low">
-                            <img src="{{ asset($item['gambar']) }}" alt="{{ $item['gambar_alt'] }}" class="h-full w-full object-cover" loading="lazy">
+                            <img src="{{ $item['gambar'] }}" alt="{{ $item['gambar_alt'] }}" class="h-full w-full object-cover" loading="lazy">
                         </div>
                         <figcaption class="flex flex-col gap-gutter-xs pt-gutter-xs">
                             <span class="font-body text-title-md text-on-surface">{{ $item['nama'] }}</span>
@@ -326,7 +334,7 @@
                         “{{ $item['kutipan'] }}”
                     </p>
                     <div class="flex items-center gap-gutter-md border-t border-outline-variant pt-gutter-md">
-                        <img src="{{ asset($item['foto']) }}" alt="{{ $item['nama'] }}" class="h-14 w-14 rounded-full border border-outline-variant object-cover" loading="lazy">
+                        <img src="{{ $item['foto'] }}" alt="{{ $item['nama'] }}" class="h-14 w-14 rounded-full border border-outline-variant object-cover" loading="lazy">
                         <div>
                             <p class="font-body text-title-md text-on-surface">{{ $item['nama'] }}</p>
                             <p class="font-body text-body-sm text-on-surface-variant">{{ $item['keterangan'] }}</p>

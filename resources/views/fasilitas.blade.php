@@ -22,7 +22,7 @@
                 <article class="grid grid-cols-1 items-center gap-gutter-lg lg:grid-cols-12 lg:gap-gutter-xl">
                     <figure class="lg:col-span-7 {{ $loop->even ? 'lg:order-2' : '' }}">
                         <div class="aspect-[4/3] overflow-hidden rounded-md border border-outline-variant bg-surface-container">
-                            <img src="{{ asset($item['gambar']) }}" alt="{{ $item['gambar_alt'] }}" class="h-full w-full object-cover" loading="lazy">
+                            <img src="{{ $item['gambar'] }}" alt="{{ $item['gambar_alt'] }}" class="h-full w-full object-cover" loading="lazy">
                         </div>
                     </figure>
 

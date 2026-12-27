@@ -29,6 +29,9 @@
         <env name="MAIL_MAILER" value="array"/>
         <env name="QUEUE_CONNECTION" value="sync"/>
         <env name="SESSION_DRIVER" value="array"/>
+        <env name="ADMIN_NAME" value="Administrator Portal"/>
+        <env name="ADMIN_EMAIL" value="admin@portal.test"/>
+        <env name="ADMIN_PASSWORD" value="rahasia-admin-uji"/>
         <env name="PULSE_ENABLED" value="false"/>
         <env name="TELESCOPE_ENABLED" value="false"/>
         <env name="NIGHTWATCH_ENABLED" value="false"/>

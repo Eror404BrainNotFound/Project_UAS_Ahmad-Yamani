@@ -14,6 +14,9 @@
     ];
 
     $navMobile = array_merge($navKiri, $navKanan);
+
+    $adminUrl = auth()->check() ? route('admin.dashboard') : route('login');
+    $adminLabel = auth()->check() ? 'Dashboard Admin' : 'Masuk Admin';
 @endphp
 
 <header
@@ -54,11 +57,10 @@
                 </a>
             @endforeach
             <a
-                href="#"
-                title="Portal pengelola (segera hadir)"
+                href="{{ $adminUrl }}"
                 class="inline-flex items-center gap-gutter-xs whitespace-nowrap rounded border border-outline-variant bg-surface-container-low px-gutter-md py-2 font-body text-label-lg text-primary transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
             >
-                Masuk Admin
+                {{ $adminLabel }}
             </a>
         </nav>
     </div>
@@ -114,12 +116,11 @@
             @endforeach
 
             <a
-                href="#"
+                href="{{ $adminUrl }}"
                 x-on:click="close()"
-                title="Portal pengelola (segera hadir)"
                 class="btn-outline mt-gutter-sm w-full"
             >
-                Masuk Admin
+                {{ $adminLabel }}
             </a>
         </nav>
     </div>

@@ -2,6 +2,27 @@
 
 namespace App\Providers;
 
+use App\Models\Alumni;
+use App\Models\Facility;
+use App\Models\HeroSlide;
+use App\Models\JobVacancy;
+use App\Models\Page;
+use App\Models\Post;
+use App\Models\SiteLink;
+use App\Models\StudyProgram;
+use App\Models\Testimonial;
+use App\Models\User;
+use App\Policies\AlumniPolicy;
+use App\Policies\FacilityPolicy;
+use App\Policies\HeroSlidePolicy;
+use App\Policies\JobVacancyPolicy;
+use App\Policies\PagePolicy;
+use App\Policies\PostPolicy;
+use App\Policies\SiteLinkPolicy;
+use App\Policies\StudyProgramPolicy;
+use App\Policies\TestimonialPolicy;
+use App\Policies\UserPolicy;
+use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\View;
 use Illuminate\Support\ServiceProvider;
 
@@ -20,14 +41,29 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        // Data contoh tautan sistem informasi untuk footer (belum ada database).
+        Gate::policy(User::class, UserPolicy::class);
+        Gate::policy(Post::class, PostPolicy::class);
+        Gate::policy(HeroSlide::class, HeroSlidePolicy::class);
+        Gate::policy(Page::class, PagePolicy::class);
+        Gate::policy(StudyProgram::class, StudyProgramPolicy::class);
+        Gate::policy(Facility::class, FacilityPolicy::class);
+        Gate::policy(Testimonial::class, TestimonialPolicy::class);
+        Gate::policy(SiteLink::class, SiteLinkPolicy::class);
+        Gate::policy(JobVacancy::class, JobVacancyPolicy::class);
+        Gate::policy(Alumni::class, AlumniPolicy::class);
+
+        // Tautan sistem informasi di footer diambil dari tabel site_links.
         View::composer('components.footer', function ($view) {
-            $view->with('siteLinks', [
-                ['label' => 'SIAKAD Nusantara', 'url' => '#'],
-                ['label' => 'Sistem Tracer Study Alumni', 'url' => '#'],
-                ['label' => 'Perpustakaan Digital & Repositori', 'url' => '#'],
-                ['label' => 'Portal Kemitraan Industri', 'url' => '#'],
-            ]);
+            $view->with('siteLinks', SiteLink::query()
+                ->where('status_aktif', true)
+                ->orderBy('urutan')
+                ->orderBy('id')
+                ->get(['label', 'url'])
+                ->map(fn (SiteLink $link) => [
+                    'label' => $link->label,
+                    'url' => $link->url,
+                ])
+                ->all());
         });
     }
 }

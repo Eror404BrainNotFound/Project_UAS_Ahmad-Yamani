@@ -26,7 +26,7 @@
 
         <figure class="mx-auto mt-gutter-xl max-w-5xl overflow-hidden rounded-md border border-outline-variant bg-surface-container">
             <div class="aspect-[16/9]">
-                <img src="{{ asset($berita['gambar']) }}" alt="{{ $berita['gambar_alt'] }}" class="h-full w-full object-cover">
+                <img src="{{ $berita['gambar'] }}" alt="{{ $berita['gambar_alt'] }}" class="h-full w-full object-cover">
             </div>
         </figure>
     </div>

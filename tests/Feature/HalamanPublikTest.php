@@ -2,15 +2,19 @@
 
 namespace Tests\Feature;
 
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Carbon;
 use Tests\TestCase;
 
 class HalamanPublikTest extends TestCase
 {
+    use RefreshDatabase;
+
     protected function setUp(): void
     {
         parent::setUp();
 
+        $this->seed();
         Carbon::setTestNow(Carbon::parse('2026-12-27 09:00:00'));
     }
 
@@ -67,13 +71,21 @@ class HalamanPublikTest extends TestCase
 
     public function test_layout_memakai_vite_dan_tidak_memakai_cdn_tailwind_atau_alpine(): void
     {
-        $this->get('/')
+        $response = $this->get('/')
             ->assertOk()
-            ->assertSee('build/assets/app-', false)
             ->assertDontSee('cdn.tailwindcss.com', false)
             ->assertDontSee('unpkg.com', false)
             ->assertDontSee('cdn.jsdelivr.net', false)
             ->assertDontSee('cdnjs.cloudflare.com', false);
+
+        $html = (string) $response->getContent();
+
+        // Saat server Vite pengembangan aktif, aset dimuat dari hot file;
+        // saat build produksi, aset dimuat dari folder build/assets.
+        $this->assertTrue(
+            str_contains($html, 'build/assets/app-') || str_contains($html, ':5173'),
+            'Halaman harus memuat aset melalui Vite.'
+        );
     }
 
     public function test_komponen_navbar_footer_slider_dan_judul_bagian_tampil(): void
@@ -131,6 +143,21 @@ class HalamanPublikTest extends TestCase
             ->assertOk()
             ->assertSeeText('Membangun Portofolio Riset untuk Industri Kreatif')
             ->assertDontSeeText('Jejak Lulusan Teknik di Sektor Energi Bersih');
+    }
+
+    public function test_pencarian_publik_tidak_peka_huruf_besar_kecil(): void
+    {
+        $this->get('/berita?q=' . urlencode('STUDI KASUS'))
+            ->assertOk()
+            ->assertSeeText('Membangun Portofolio Riset untuk Industri Kreatif');
+
+        $this->get('/lowongan?q=' . urlencode('DESIGNER'))
+            ->assertOk()
+            ->assertSeeText('Product Designer (Junior–Mid)');
+
+        $this->get('/alumni?q=' . urlencode('NADIA'))
+            ->assertOk()
+            ->assertSeeText('Nadia Permata, S.Ds.');
     }
 
     public function test_filter_kategori_dan_paginasi_berita(): void

@@ -7,7 +7,7 @@
         ['label' => 'Profil & Visi-Misi', 'url' => route('profil')],
         ['label' => 'Program Studi', 'url' => route('program-studi')],
         ['label' => 'Fasilitas Pusat Karier', 'url' => route('fasilitas')],
-        ['label' => 'Portal Pengelola (Admin)', 'url' => '#'],
+        ['label' => 'Portal Pengelola (Admin)', 'url' => auth()->check() ? route('admin.dashboard') : route('login')],
     ];
 @endphp
 

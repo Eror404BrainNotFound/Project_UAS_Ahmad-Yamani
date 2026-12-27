@@ -98,7 +98,7 @@
                     <article class="group flex flex-col gap-gutter-md">
                         <div class="aspect-square overflow-hidden rounded-md border border-outline-variant bg-surface-container">
                             <img
-                                src="{{ asset($profil['foto']) }}"
+                                src="{{ $profil['foto'] }}"
                                 alt="Foto {{ $profil['nama'] }}"
                                 class="h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105"
                                 loading="lazy"

@@ -49,7 +49,7 @@
         <aside class="flex flex-col gap-gutter-lg rounded-md border border-outline-variant bg-surface-container-low p-gutter-lg lg:sticky lg:top-28 lg:col-span-4">
             <div class="flex items-center gap-gutter-md">
                 @if (! empty($lowongan['logo']))
-                    <img src="{{ asset($lowongan['logo']) }}" alt="Logo {{ $lowongan['perusahaan'] }}" class="h-14 w-14 shrink-0 rounded-full border border-outline-variant object-cover">
+                    <img src="{{ $lowongan['logo'] }}" alt="Logo {{ $lowongan['perusahaan'] }}" class="h-14 w-14 shrink-0 rounded-full border border-outline-variant object-cover">
                 @else
                     <span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-outline-variant bg-primary font-headline text-headline-sm text-on-primary" aria-hidden="true">
                         {{ mb_substr($lowongan['perusahaan'], 0, 1) }}

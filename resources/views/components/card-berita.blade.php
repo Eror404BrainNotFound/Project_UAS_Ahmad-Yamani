@@ -13,7 +13,7 @@
     <article {{ $attributes->merge(['class' => 'group']) }}>
         <a href="{{ $url }}" class="flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 focus-visible:ring-offset-surface rounded-md">
             <div class="aspect-[16/9] overflow-hidden rounded-md border border-outline-variant bg-surface-container">
-                <img src="{{ asset($berita['gambar']) }}" alt="{{ $berita['gambar_alt'] }}" class="h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105" loading="eager">
+                <img src="{{ $berita['gambar'] }}" alt="{{ $berita['gambar_alt'] }}" class="h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105" loading="eager">
             </div>
             <div class="flex flex-wrap items-center gap-gutter-sm">
                 <span class="font-body text-label-md uppercase text-accent">{{ $berita['kategori'] }}</span>
@@ -37,7 +37,7 @@
     <article {{ $attributes->merge(['class' => 'group']) }}>
         <a href="{{ $url }}" class="flex flex-col gap-gutter-sm rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 focus-visible:ring-offset-surface">
             <div class="{{ $aspect }} overflow-hidden rounded border border-outline-variant bg-surface-container">
-                <img src="{{ asset($berita['gambar']) }}" alt="{{ $berita['gambar_alt'] }}" class="h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105" loading="lazy">
+                <img src="{{ $berita['gambar'] }}" alt="{{ $berita['gambar_alt'] }}" class="h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105" loading="lazy">
             </div>
             <span class="font-body text-label-sm uppercase {{ $varian === 'pendamping' ? 'text-primary' : 'text-accent' }}">{{ $berita['kategori'] }}</span>
             <h3 class="font-headline text-headline-sm text-on-surface text-balance transition-colors duration-state-change group-hover:text-primary">
@@ -56,7 +56,7 @@
         <a href="{{ $url }}" class="grid grid-cols-1 gap-gutter-md rounded px-gutter-md py-gutter-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary sm:-mx-gutter-md sm:grid-cols-12 sm:items-center">
             <div class="overflow-hidden rounded border border-outline-variant bg-surface-container sm:col-span-4">
                 <div class="aspect-[4/3]">
-                    <img src="{{ asset($berita['gambar']) }}" alt="{{ $berita['gambar_alt'] }}" class="h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105" loading="lazy">
+                    <img src="{{ $berita['gambar'] }}" alt="{{ $berita['gambar_alt'] }}" class="h-full w-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105" loading="lazy">
                 </div>
             </div>
             <div class="flex flex-col gap-gutter-xs sm:col-span-8">
