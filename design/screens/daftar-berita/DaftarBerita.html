@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Berita — Pusat Karier dan Alumni Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Navbar dengan Logo di Tengah -->
+  <header class="border-b border-outline-variant bg-surface sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-page-margin py-5 grid grid-cols-3 items-center">
+      <nav aria-label="Navigasi kiri" class="flex items-center gap-gutter-xl">
+        <a href="../beranda/Beranda.html" class="font-body text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Beranda</span>
+        </a>
+        <a href="../daftar-lowongan/DaftarLowongan.html" class="font-body text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Lowongan</span>
+        </a>
+        <a href="#" class="font-body text-label-lg text-primary border-b-2 border-primary pb-1">
+          <span data-design-text-token="label-lg">Berita</span>
+        </a>
+      </nav>
+
+      <a href="../beranda/Beranda.html" class="flex flex-col items-center justify-center text-center group">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-primary text-2xl" aria-hidden="true">spa</span>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tracking-tight">Nusantara</span>
+        </div>
+        <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant uppercase tracking-widest">Pusat Karier &amp; Alumni</span>
+      </a>
+
+      <nav aria-label="Navigasi kanan" class="flex items-center justify-end gap-gutter-xl">
+        <a href="../direktori-alumni/DirektoriAlumni.html" class="font-body text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Direktori Alumni</span>
+        </a>
+        <a href="../login-admin/LoginAdmin.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-primary border border-outline-variant bg-surface-container-low px-gutter-md py-2 rounded hover:bg-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Masuk Admin</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl mx-auto w-full px-page-margin py-section">
+    <!-- Header Editorial Berita -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg pb-gutter-xl border-b border-outline-variant">
+      <div class="flex flex-col gap-gutter-xs max-w-2xl">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-accent uppercase tracking-widest">Majalah Karier Nusantara</span>
+        <h1 data-design-text-token="display-md" class="font-headline text-display-md text-on-surface">Warta, Esai &amp; Liputan Alumni</h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+          Kumpulan catatan lapangan, panduan transisi karier, dan kisah perjalanan lulusan Nusantara di berbagai industri.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <button type="button" class="px-gutter-md py-2 rounded-full bg-primary text-on-primary font-body text-label-md">Semua</button>
+        <button type="button" class="px-gutter-md py-2 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant hover:text-primary font-body text-label-md">Liputan Kampus</button>
+        <button type="button" class="px-gutter-md py-2 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant hover:text-primary font-body text-label-md">Kisah Alumni</button>
+        <button type="button" class="px-gutter-md py-2 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant hover:text-primary font-body text-label-md">Panduan Karier</button>
+      </div>
+    </div>
+
+    <!-- Berita Utama Besar -->
+    <section class="py-gutter-xl border-b border-outline-variant">
+      <a href="../detail-berita/DetailBerita.html" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center group">
+        <div class="lg:col-span-7 aspect-[16/9] rounded-md overflow-hidden border border-outline-variant bg-surface-container">
+          <img src="../../images/news_featured.jpg" alt="Pekan Karier Nusantara 2026" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+        </div>
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-accent uppercase">Sorotan Utama</span>
+            <span class="text-on-surface-variant">·</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">24 Des 2026</span>
+          </div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface group-hover:text-primary transition-colors text-balance">
+            Pekan Karier &amp; Temu Alumni 2026: Merajut Ekosistem Kerja Berkelanjutan
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Lebih dari delapan puluh praktisi industri dan alumni lintas angkatan hadir langsung di Gedung Utama untuk membedah portofolio mahasiswa tingkat akhir dan membuka jalur rekrutmen awal.
+          </p>
+          <span class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-primary">
+            <span data-design-text-token="label-lg">Baca selengkapnya</span>
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+          </span>
+        </div>
+      </a>
+    </section>
+
+    <!-- Daftar Artikel Editorial -->
+    <section class="py-gutter-xl divide-y divide-outline-variant">
+      <article class="py-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+        <div class="md:col-span-3 aspect-[4/3] rounded overflow-hidden border border-outline-variant bg-surface-container">
+          <img src="../../images/news_thumb_1.jpg" alt="Jejak Lulusan Teknik di Sektor Energi Bersih" class="w-full h-full object-cover">
+        </div>
+        <div class="md:col-span-7 flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-primary uppercase">Kisah Alumni</span>
+            <span class="text-on-surface-variant">·</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">19 Des 2026 · Oleh Tim Redaksi</span>
+          </div>
+          <a href="../detail-berita/DetailBerita.html" class="hover:text-primary transition-colors">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Jejak Lulusan Teknik di Sektor Energi Bersih Indonesia</h3>
+          </a>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose">
+            Bagaimana tiga insinyur muda Nusantara merintis proyek pembangkit surya komunitas di Jawa Tengah dan Nusa Tenggara.
+          </p>
+        </div>
+        <div class="md:col-span-2 flex justify-end">
+          <a href="../detail-berita/DetailBerita.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-primary hover:underline">
+            <span data-design-text-token="label-lg">Baca</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="py-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+        <div class="md:col-span-3 aspect-[4/3] rounded overflow-hidden border border-outline-variant bg-surface-container">
+          <img src="../../images/news_thumb_2.jpg" alt="Membangun Portofolio Riset" class="w-full h-full object-cover">
+        </div>
+        <div class="md:col-span-7 flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-primary uppercase">Panduan Karier</span>
+            <span class="text-on-surface-variant">·</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">12 Des 2026 · Oleh Rina Kusumawati</span>
+          </div>
+          <a href="../detail-berita/DetailBerita.html" class="hover:text-primary transition-colors">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Membangun Portofolio Riset untuk Industri Kreatif &amp; Produk</h3>
+          </a>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose">
+            Tips menyusun studi kasus yang ringkas, jujur pada proses, dan mudah dipahami oleh perekrut dalam waktu kurang dari tiga menit.
+          </p>
+        </div>
+        <div class="md:col-span-2 flex justify-end">
+          <a href="../detail-berita/DetailBerita.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-primary hover:underline">
+            <span data-design-text-token="label-lg">Baca</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="py-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+        <div class="md:col-span-3 aspect-[4/3] rounded overflow-hidden border border-outline-variant bg-surface-container">
+          <img src="../../images/facility_1.jpg" alt="Layanan Konseling Karier" class="w-full h-full object-cover">
+        </div>
+        <div class="md:col-span-7 flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-accent uppercase">Liputan Kampus</span>
+            <span class="text-on-surface-variant">·</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">04 Des 2026 · Oleh Tim Redaksi</span>
+          </div>
+          <a href="../detail-berita/DetailBerita.html" class="hover:text-primary transition-colors">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Wajah Baru Ruang Konseling &amp; Bilik Wawancara Nusantara</h3>
+          </a>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose">
+            Fasilitas baru yang dirancang tenang dan bebas biaya bagi seluruh mahasiswa tingkat akhir untuk menjalani wawancara daring profesional.
+          </p>
+        </div>
+        <div class="md:col-span-2 flex justify-end">
+          <a href="../detail-berita/DetailBerita.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-primary hover:underline">
+            <span data-design-text-token="label-lg">Baca</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Paginasi -->
+    <div class="pt-gutter-lg flex items-center justify-between border-t border-outline-variant">
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Menampilkan 1–4 dari 24 artikel</span>
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" disabled class="px-gutter-md py-2 rounded border border-outline-variant text-on-surface-variant opacity-50 font-body text-label-md">Sebelumnya</button>
+        <button type="button" class="px-gutter-md py-2 rounded bg-primary text-on-primary font-body text-label-md tabular-nums">1</button>
+        <button type="button" class="px-gutter-md py-2 rounded border border-outline-variant text-on-surface hover:bg-surface-container font-body text-label-md tabular-nums">2</button>
+        <button type="button" class="px-gutter-md py-2 rounded border border-outline-variant text-on-surface hover:bg-surface-container font-body text-label-md">Berikutnya</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Hijau Berisi Tautan Sistem Informasi -->
+  <footer class="bg-primary text-on-primary pt-section pb-gutter-xl">
+    <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-on-primary/20">
+      <div class="md:col-span-5 flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">spa</span>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm">Pusat Karier &amp; Alumni Nusantara</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/80 max-w-prose">
+          Gedung Grha Cendekia Lantai 1, Jl. Pendidikan Raya No. 18, Yogyakarta. Melayani mahasiswa, lulusan, dan mitra industri setiap Senin–Jumat pukul 08.00–16.30 WIB.
+        </p>
+      </div>
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest text-on-primary/70">Jelajahi Portal</h3>
+        <ul class="flex flex-col gap-gutter-sm">
+          <li><a href="../daftar-lowongan/DaftarLowongan.html" class="font-body text-body-md hover:underline">Lowongan Kerja &amp; Magang</a></li>
+          <li><a href="#" class="font-body text-body-md hover:underline">Majalah &amp; Berita Karier</a></li>
+          <li><a href="../direktori-alumni/DirektoriAlumni.html" class="font-body text-body-md hover:underline">Direktori Alumni Nusantara</a></li>
+          <li><a href="../login-admin/LoginAdmin.html" class="font-body text-body-md hover:underline">Portal Pengelola (Admin)</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest text-on-primary/70">Sistem Informasi Terhubung</h3>
+        <ul class="flex flex-col gap-gutter-sm">
+          <li><a href="#siakad" class="font-body text-body-md hover:underline inline-flex items-center gap-gutter-xs">SIAKAD Nusantara <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span></a></li>
+          <li><a href="#tracer" class="font-body text-body-md hover:underline inline-flex items-center gap-gutter-xs">Sistem Tracer Study Alumni <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span></a></li>
+          <li><a href="#perpus" class="font-body text-body-md hover:underline inline-flex items-center gap-gutter-xs">Perpustakaan Digital &amp; Repositori <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span></a></li>
+          <li><a href="#mitra" class="font-body text-body-md hover:underline inline-flex items-center gap-gutter-xs">Portal Kemitraan Industri <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-page-margin pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-on-primary/70">
+      <p data-design-text-token="body-sm" class="font-body text-body-sm">© 2026 Pusat Karier dan Alumni Nusantara. Seluruh hak cipta dilindungi.</p>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm">karier@nusantara.ac.id · (0274) 550-219</p>
+    </div>
+  </footer>
+</body>
+</html>

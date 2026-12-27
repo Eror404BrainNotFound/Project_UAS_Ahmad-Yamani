@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin — Pusat Karier dan Alumni Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen">
+
+  <!-- Layar Terbelah (Split Screen) -->
+  <div class="min-h-screen grid grid-cols-1 lg:grid-cols-12">
+    <!-- Sisi Kiri: Foto Editorial Kampus & Kutipan -->
+    <div class="lg:col-span-6 relative bg-primary text-on-primary min-h-screen hidden lg:flex flex-col justify-between p-gutter-xl overflow-hidden">
+      <img src="../../images/login_editorial.jpg" alt="Halaman kampus Nusantara di pagi hari" class="absolute inset-0 w-full h-full object-cover opacity-35">
+      <div class="relative z-10 flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-2xl" aria-hidden="true">spa</span>
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm">Nusantara</span>
+      </div>
+
+      <div class="relative z-10 flex flex-col gap-gutter-md max-w-lg">
+        <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest text-on-primary/80">Portal Pengelola Internal</span>
+        <blockquote data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-primary text-balance">
+          “Setiap lowongan yang terverifikasi dan data alumni yang terjaga adalah jembatan bagi masa depan lulusan kami.”
+        </blockquote>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/80">
+          Pusat Karier dan Alumni Nusantara · Yogyakarta
+        </p>
+      </div>
+    </div>
+
+    <!-- Sisi Kanan: Formulir Masuk Admin -->
+    <main class="lg:col-span-6 flex flex-col justify-between p-gutter-xl lg:p-section bg-surface">
+      <div class="flex items-center justify-between">
+        <a href="../beranda/Beranda.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-primary hover:underline">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg">Kembali ke Beranda</span>
+        </a>
+        <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant uppercase tracking-widest">Akses Terbatas</span>
+      </div>
+
+      <div class="w-full max-w-md mx-auto flex flex-col gap-gutter-xl my-auto py-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="display-md" class="font-headline text-display-md text-on-surface">Masuk Pengelola</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Gunakan akun staf resmi Pusat Karier &amp; Alumni untuk mengelola berita, lowongan, dan direktori.
+          </p>
+        </div>
+
+        <form action="../dashboard-admin/DashboardAdmin.html" class="flex flex-col gap-gutter-lg">
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface">Email Institusi</span>
+            <input type="email" value="redaksi.karier@nusantara.ac.id" placeholder="nama@nusantara.ac.id" required class="w-full rounded bg-surface-container-low border border-outline-variant px-gutter-md py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface">Kata Sandi</span>
+              <a href="#lupa" class="font-body text-label-sm text-accent hover:underline">Lupa kata sandi?</a>
+            </div>
+            <input type="password" value="••••••••••••" required class="w-full rounded bg-surface-container-low border border-outline-variant px-gutter-md py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+
+          <label class="flex items-center gap-gutter-sm cursor-pointer">
+            <input type="checkbox" checked class="rounded border-outline text-primary focus:ring-primary">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Pertahankan sesi masuk di perangkat ini</span>
+          </label>
+
+          <button
+            data-component-id="button-primary"
+            data-component-type="button"
+            data-component-variant="primary"
+            type="submit"
+            class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-3.5 rounded font-body text-label-lg transition-colors duration-state-change hover:bg-on-primary-container"
+          >
+            <span data-design-text-token="label-lg">Masuk ke Dasbor</span>
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+          </button>
+        </form>
+      </div>
+
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-center">
+        Kendala akses? Hubungi Pusat Layanan TI di ekstensi 204.
+      </p>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Field — Nusantara Karier — Editorial Design System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface p-gutter-xl max-w-5xl mx-auto font-body">
+
+  <header class="mb-12 border-b border-outline-variant pb-gutter-lg">
+    <h1 class="font-headline text-headline-lg text-on-surface mb-2">Kolom Input (Input Field)</h1>
+    <p class="text-body-md text-on-surface-variant">
+      Elemen formulir untuk pencarian lowongan, filter direktori alumni, login admin, dan pengelolaan data portal.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-on-surface mb-2">text</h2>
+    <p class="text-body-sm text-on-surface-variant mb-6">
+      Input teks standar dengan label yang jelas, permukaan kertas bersih, dan teks petunjuk opsional di bawahnya.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg max-w-3xl">
+      <!-- COMPONENT: input-field-text -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface">Nama Lengkap</span>
+        <input type="text" placeholder="Masukkan nama lengkap" aria-describedby="input-field-text-1-hint" class="w-full rounded bg-surface-container-low border border-outline-variant px-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+        <span id="input-field-text-1-hint" data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">Sesuai ijazah atau transkrip akademik</span>
+      </label>
+
+      <!-- COMPONENT: input-field-error -->
+      <label data-component-id="input-field-error" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface">Email Institusi</span>
+        <input type="email" value="admin@kampus" aria-invalid="true" aria-describedby="input-text-1-error" class="w-full rounded bg-surface-container-low border border-error px-gutter-md py-2.5 text-body-md text-on-surface focus:border-error focus:ring-1 focus:ring-error">
+        <span id="input-text-1-error" role="alert" data-design-text-token="body-sm" class="text-body-sm text-error">Gunakan domain resmi @nusantara.ac.id</span>
+      </label>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-on-surface mb-2">with-icon</h2>
+    <p class="text-body-sm text-on-surface-variant mb-6">
+      Kolom pencarian dan input dengan ikon pengarah di sisi kiri untuk memudahkan pemindaian cepat.
+    </p>
+    <div class="max-w-md">
+      <!-- COMPONENT: input-field-icon -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface">Cari Lowongan atau Perusahaan</span>
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-lg pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Posisi, keahlian, atau kota..." class="w-full rounded bg-surface-container-low border border-outline-variant pl-10 pr-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+        </div>
+      </label>
+    </div>
+  </section>
+
+</body>
+</html>

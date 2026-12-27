@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda (Mobile 360px) — Pusat Karier dan Alumni Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Navbar Mobile dengan Menu Hamburger -->
+  <header class="border-b border-outline-variant bg-surface sticky top-0 z-30">
+    <div class="w-full max-w-[360px] mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-2.5 min-w-0">
+        <span class="material-symbols-outlined text-primary text-2xl shrink-0" aria-hidden="true">spa</span>
+        <div class="flex flex-col min-w-0">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary leading-tight tracking-tight">Nusantara</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant uppercase tracking-wider leading-tight">Pusat Karier &amp; Alumni</span>
+        </div>
+      </a>
+
+      <button
+        id="mobile-menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+        aria-label="Buka menu navigasi"
+        class="inline-flex items-center justify-center w-11 h-11 rounded bg-surface-container-low border border-outline-variant text-on-surface hover:bg-surface-container transition-colors duration-state-change shrink-0"
+      >
+        <span id="mobile-menu-icon" class="material-symbols-outlined text-xl" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <!-- Drawer Navigasi Hamburger -->
+    <nav id="mobile-nav-drawer" aria-label="Navigasi utama mobile" hidden class="border-t border-outline-variant bg-surface-container-low">
+      <div class="w-full max-w-[360px] mx-auto px-4 py-4 flex flex-col gap-1">
+        <a href="#" class="flex items-center justify-between px-3 py-2.5 rounded bg-primary-container text-on-primary-container font-body text-label-lg">
+          <span data-design-text-token="label-lg">Beranda</span>
+          <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../daftar-lowongan/DaftarLowongan.html" class="flex items-center justify-between px-3 py-2.5 rounded text-on-surface hover:bg-surface-container font-body text-label-lg transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Lowongan</span>
+          <span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </a>
+        <a href="../daftar-berita/DaftarBerita.html" class="flex items-center justify-between px-3 py-2.5 rounded text-on-surface hover:bg-surface-container font-body text-label-lg transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Berita</span>
+          <span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </a>
+        <a href="../direktori-alumni/DirektoriAlumni.html" class="flex items-center justify-between px-3 py-2.5 rounded text-on-surface hover:bg-surface-container font-body text-label-lg transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Direktori Alumni</span>
+          <span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </a>
+        <div class="pt-3 mt-2 border-t border-outline-variant">
+          <a href="../login-admin/LoginAdmin.html" class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-4 py-2.5 rounded font-body text-label-lg hover:bg-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">lock</span>
+            <span data-design-text-token="label-lg">Masuk Admin</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+    <!-- 1. Hero Mobile -->
+    <section class="w-full max-w-[360px] mx-auto px-4 pt-8 pb-12 flex flex-col gap-6">
+      <div class="flex flex-col gap-4">
+        <p data-design-text-token="label-md" class="font-body text-label-md text-accent uppercase tracking-widest">Edisi Karier &amp; Jejaring 2026</p>
+        <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-on-surface text-balance">
+          Menjembatani Gagasan Kampus dengan Dunia Kerja Nyata.
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          Temukan peluang karier terkurasi dari mitra industri terpercaya, bimbingan konselor profesional, dan jejaring ribuan alumni Nusantara.
+        </p>
+
+        <!-- Kotak Cari Lowongan -->
+        <form action="../daftar-lowongan/DaftarLowongan.html" class="bg-surface-container-low border border-outline-variant rounded-md p-2 flex flex-col gap-2">
+          <label class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-lg pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Cari posisi, keahlian, atau perusahaan..." class="w-full bg-transparent border-0 pl-10 pr-3 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-0">
+          </label>
+          <button
+            data-component-id="button-primary"
+            data-component-type="button"
+            data-component-variant="primary"
+            type="submit"
+            class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-4 py-3 rounded font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container"
+          >
+            <span data-design-text-token="label-lg">Cari Lowongan</span>
+          </button>
+        </form>
+
+        <!-- Statistik Ringkas -->
+        <div class="grid grid-cols-3 gap-2 pt-2 border-t border-outline-variant">
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tabular-nums">148+</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Lowongan aktif</span>
+          </div>
+          <div class="flex flex-col border-l border-outline-variant pl-3">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tabular-nums">12.400</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Alumni</span>
+          </div>
+          <div class="flex flex-col border-l border-outline-variant pl-3">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tabular-nums">310</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Mitra industri</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Foto Slider Berbingkai Lengkung -->
+      <div class="flex flex-col gap-3 pt-2">
+        <div class="rounded-t-full overflow-hidden border border-outline-variant bg-surface-container aspect-[3/4] relative">
+          <img id="hero-slide-1" src="../../images/hero_arch_1.jpg" alt="Mahasiswa dan alumni muda berdiskusi di ruang kerja Nusantara" class="w-full h-full object-cover">
+          <img id="hero-slide-2" src="../../images/hero_arch_2.jpg" alt="Lulusan Nusantara di studio arsitektur modern" class="w-full h-full object-cover hidden">
+        </div>
+        <div class="flex items-center justify-between gap-3">
+          <p id="hero-caption" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            Kolaborasi lintas disiplin di Ruang Karier Nusantara
+          </p>
+          <div class="flex items-center gap-2 shrink-0">
+            <button
+              id="hero-prev"
+              data-component-id="button-icon"
+              data-component-type="button"
+              data-component-variant="icon"
+              type="button"
+              aria-label="Foto sebelumnya"
+              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-low border border-outline-variant text-on-surface hover:bg-surface-container transition-colors duration-state-change"
+            >
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_back</span>
+            </button>
+            <button
+              id="hero-next"
+              data-component-id="button-icon"
+              data-component-type="button"
+              data-component-variant="icon"
+              type="button"
+              aria-label="Foto berikutnya"
+              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-low border border-outline-variant text-on-surface hover:bg-surface-container transition-colors duration-state-change"
+            >
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Sambutan Pimpinan Bergaya Kutipan Majalah -->
+    <section class="bg-surface-container border-y border-outline-variant py-12">
+      <div class="w-full max-w-[360px] mx-auto px-4 flex flex-col gap-5">
+        <div class="flex items-center gap-4">
+          <div class="w-20 h-20 rounded-full overflow-hidden border border-outline-variant bg-surface-container-low shrink-0">
+            <img src="../../images/rector_portrait.jpg" alt="Prof. Dr. Hendrawan Kusuma" class="w-full h-full object-cover">
+          </div>
+          <div>
+            <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Prof. Dr. Hendrawan Kusuma</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Direktur Pusat Karier &amp; Alumni Nusantara</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <span class="font-headline text-display-md-mobile text-accent leading-none" aria-hidden="true">“</span>
+          <blockquote data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface text-pretty">
+            Karier bukan sekadar daftar pekerjaan yang kita lamar setelah wisuda, melainkan percakapan panjang antara rasa ingin tahu intelektual dan kontribusi nyata bagi masyarakat.
+          </blockquote>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Kami membangun portal ini sebagai ruang temu yang tenang namun hidup—tempat mahasiswa menempa kesiapan diri, dan alumni kembali berbagi pengalaman berharga.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Lowongan Terbaru Berbentuk Daftar Baris -->
+    <section class="w-full max-w-[360px] mx-auto px-4 py-12">
+      <div class="flex flex-col gap-2 pb-4 border-b border-outline-variant">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-accent uppercase tracking-widest">Peluang Terkurasi</span>
+        <div class="flex items-end justify-between gap-2">
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Lowongan Terbaru</h2>
+          <a href="../daftar-lowongan/DaftarLowongan.html" class="inline-flex items-center gap-1 font-body text-label-md text-primary hover:underline shrink-0">
+            <span data-design-text-token="label-md">Semua (148)</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="divide-y divide-outline-variant">
+        <a href="../detail-lowongan/DetailLowongan.html" class="py-4 flex flex-col gap-2.5 group">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface group-hover:text-primary transition-colors">Analis Riset Kebijakan Publik</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Lembaga Kajian Pembangunan Nusantara</p>
+            </div>
+            <span class="material-symbols-outlined text-lg text-primary shrink-0" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container">
+              <span data-design-text-token="label-sm" class="text-label-sm">Penuh Waktu</span>
+            </span>
+            <div class="flex items-center gap-2 text-on-surface-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Jakarta Pusat</span>
+              <span>·</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">Tutup 15 Jan</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="../detail-lowongan/DetailLowongan.html" class="py-4 flex flex-col gap-2.5 group">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface group-hover:text-primary transition-colors">Product Designer (Junior–Mid)</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Karya Digital Finansial</p>
+            </div>
+            <span class="material-symbols-outlined text-lg text-primary shrink-0" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container">
+              <span data-design-text-token="label-sm" class="text-label-sm">Penuh Waktu</span>
+            </span>
+            <div class="flex items-center gap-2 text-on-surface-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Bandung (Hibrida)</span>
+              <span>·</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">Tutup 20 Jan</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="../detail-lowongan/DetailLowongan.html" class="py-4 flex flex-col gap-2.5 group">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface group-hover:text-primary transition-colors">Insinyur Energi Terbarukan</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">PT Surya Hijau Mandiri</p>
+            </div>
+            <span class="material-symbols-outlined text-lg text-primary shrink-0" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <span data-component-id="badge-accent" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container">
+              <span data-design-text-token="label-sm" class="text-label-sm">Segera Ditutup</span>
+            </span>
+            <div class="flex items-center gap-2 text-on-surface-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Surabaya</span>
+              <span>·</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">Tutup 31 Des</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="../detail-lowongan/DetailLowongan.html" class="py-4 flex flex-col gap-2.5 group">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface group-hover:text-primary transition-colors">Program Magang Riset Arsitektur</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Studio Ruang Tropis</p>
+            </div>
+            <span class="material-symbols-outlined text-lg text-primary shrink-0" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container">
+              <span data-design-text-token="label-sm" class="text-label-sm">Magang</span>
+            </span>
+            <div class="flex items-center gap-2 text-on-surface-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Yogyakarta</span>
+              <span>·</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">Tutup 10 Feb</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 4. Berita Utama + Pengumuman Terkini -->
+    <section class="w-full max-w-[360px] mx-auto px-4 pb-12 flex flex-col gap-10">
+      <!-- Warta Karier Nusantara -->
+      <div class="flex flex-col gap-6">
+        <div class="flex flex-col gap-2 pb-4 border-b border-outline-variant">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-accent uppercase tracking-widest">Majalah &amp; Liputan</span>
+          <div class="flex items-end justify-between gap-2">
+            <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Warta Karier Nusantara</h2>
+            <a href="../daftar-berita/DaftarBerita.html" class="inline-flex items-center gap-1 font-body text-label-md text-primary hover:underline shrink-0">
+              <span data-design-text-token="label-md">Semua</span>
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Berita Utama -->
+        <a href="../detail-berita/DetailBerita.html" class="flex flex-col gap-3 group">
+          <div class="rounded-md overflow-hidden border border-outline-variant aspect-[16/9] bg-surface-container">
+            <img src="../../images/news_featured.jpg" alt="Lokakarya mentoring karier di atrium kampus" class="w-full h-full object-cover">
+          </div>
+          <div class="flex items-center gap-2">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-accent uppercase">Sorotan Utama</span>
+            <span class="text-on-surface-variant">·</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">24 Des 2026</span>
+          </div>
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary transition-colors text-balance">
+            Pekan Karier &amp; Temu Alumni 2026: Merajut Ekosistem Kerja Berkelanjutan
+          </h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Lebih dari delapan puluh praktisi industri dan alumni lintas angkatan hadir di Gedung Utama untuk membedah portofolio mahasiswa tingkat akhir.
+          </p>
+        </a>
+
+        <!-- Dua Berita Pendamping -->
+        <div class="flex flex-col gap-5 pt-5 border-t border-outline-variant">
+          <a href="../detail-berita/DetailBerita.html" class="grid grid-cols-12 gap-3 items-start group">
+            <div class="col-span-4 aspect-[4/3] rounded overflow-hidden border border-outline-variant bg-surface-container">
+              <img src="../../images/news_thumb_1.jpg" alt="Insinyur muda energi terbarukan" class="w-full h-full object-cover">
+            </div>
+            <div class="col-span-8 flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm text-primary uppercase">Kisah Alumni</span>
+              <h4 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface group-hover:text-primary transition-colors leading-snug">
+                Jejak Lulusan Teknik di Sektor Energi Bersih
+              </h4>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">19 Des 2026 · 4 menit baca</span>
+            </div>
+          </a>
+
+          <a href="../detail-berita/DetailBerita.html" class="grid grid-cols-12 gap-3 items-start group">
+            <div class="col-span-4 aspect-[4/3] rounded overflow-hidden border border-outline-variant bg-surface-container">
+              <img src="../../images/news_thumb_2.jpg" alt="Diskusi alumni di kafe" class="w-full h-full object-cover">
+            </div>
+            <div class="col-span-8 flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm text-primary uppercase">Panduan Karier</span>
+              <h4 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface group-hover:text-primary transition-colors leading-snug">
+                Membangun Portofolio Riset untuk Industri Kreatif
+              </h4>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">12 Des 2026 · 6 menit baca</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Pengumuman Terkini (Garis Waktu) -->
+      <aside class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-5">
+        <div class="flex flex-col gap-1 pb-3 border-b border-outline-variant">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-accent uppercase tracking-widest">Agenda Resmi</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Pengumuman Terkini</h2>
+        </div>
+
+        <ol class="relative border-l border-outline-variant pl-5 flex flex-col gap-6 ml-1.5">
+          <li class="relative">
+            <span class="absolute -left-[25px] top-1.5 w-2.5 h-2.5 rounded-full bg-accent border-2 border-surface"></span>
+            <time data-design-text-token="label-md" class="font-body text-label-md text-accent tabular-nums">05 Januari 2027</time>
+            <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface mt-0.5">Pembukaan Beasiswa Persiapan Karier Global</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-1">Pendaftaran program bimbingan sertifikasi internasional untuk lulusan 2025–2026.</p>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[25px] top-1.5 w-2.5 h-2.5 rounded-full bg-primary border-2 border-surface"></span>
+            <time data-design-text-token="label-md" class="font-body text-label-md text-primary tabular-nums">14 Januari 2027</time>
+            <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface mt-0.5">Rekrutmen Kampus PT Bank Mandiri &amp; Mitra</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-1">Sesi pemaparan Officer Development Program di Auditorium Lantai 2.</p>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[25px] top-1.5 w-2.5 h-2.5 rounded-full bg-outline border-2 border-surface"></span>
+            <time data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant tabular-nums">28 Januari 2027</time>
+            <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface mt-0.5">Batas Akhir Pengisian Tracer Study Angkatan 2024</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-1">Pembaruan status pekerjaan alumni melalui tautan sistem informasi.</p>
+          </li>
+        </ol>
+
+        <div class="bg-surface-container border border-outline-variant rounded p-4 flex flex-col gap-1.5">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-accent uppercase">Layanan Konseling</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">
+            Butuh tinjauan CV atau simulasi wawancara kerja bersama konselor karier?
+          </p>
+          <a href="../daftar-lowongan/DaftarLowongan.html" class="font-body text-label-md text-primary hover:underline inline-flex items-center gap-1 mt-1">
+            <span data-design-text-token="label-md">Jadwalkan sesi konsultasi</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- 5. Visi-Misi dalam Blok Bernomor -->
+    <section class="bg-surface-container-low border-y border-outline-variant py-12">
+      <div class="w-full max-w-[360px] mx-auto px-4 flex flex-col gap-6">
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-accent uppercase tracking-widest">Arah Kelembagaan</span>
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Visi &amp; Misi Kami</h2>
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <div class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span data-design-text-token="display-md-mobile" class="font-headline text-display-md-mobile text-primary tabular-nums leading-none">01</span>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">Visi Pengembangan Talenta</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Menjadi pusat rujukan pengembangan karier dan jejaring alumni yang melahirkan profesional berintegritas, adaptif, serta berdampak bagi pembangunan nasional.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span data-design-text-token="display-md-mobile" class="font-headline text-display-md-mobile text-accent tabular-nums leading-none">02</span>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">Kemitraan Industri Bermakna</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Menyelaraskan kurikulum dan kesiapan kerja mahasiswa melalui program magang terstruktur, kuliah praktisi, dan riset terapan bersama mitra industri.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span data-design-text-token="display-md-mobile" class="font-headline text-display-md-mobile text-primary tabular-nums leading-none">03</span>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">Jejaring Alumni Lintas Generasi</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Merawat ikatan alumni di dalam dan luar negeri melalui direktori terpadu, forum mentoring sebaya, dan pendataan tracer study yang akurat.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Program Studi Berupa Daftar yang Bisa Dibuka -->
+    <section class="w-full max-w-[360px] mx-auto px-4 py-12 flex flex-col gap-6">
+      <div class="flex flex-col gap-2">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-accent uppercase tracking-widest">Peta Keahlian</span>
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Program Studi &amp; Prospek Karier</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          Pilih program studi untuk melihat profil kompetensi lulusan dan sebaran mitra industri terkait.
+        </p>
+      </div>
+
+      <div class="divide-y divide-outline-variant border-y border-outline-variant">
+        <details class="group py-3" open>
+          <summary class="flex items-center justify-between gap-2 cursor-pointer list-none py-1.5">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface group-hover:text-primary">Teknik Informatika &amp; Sains Data</span>
+            <span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform duration-state-change shrink-0" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="pt-2 pb-3 flex flex-col gap-2">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Lulusan berfokus pada rekayasa perangkat lunak, arsitektur sistem awan, kecerdasan buatan terapan, dan analitika data bisnis.
+            </p>
+            <div class="flex flex-wrap gap-2 text-primary">
+              <span data-design-text-token="label-md" class="font-body text-label-md tabular-nums">94% terserap dalam 6 bulan</span>
+              <span class="text-on-surface-variant">·</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md tabular-nums">64 mitra teknologi</span>
+            </div>
+          </div>
+        </details>
+
+        <details class="group py-3">
+          <summary class="flex items-center justify-between gap-2 cursor-pointer list-none py-1.5">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface group-hover:text-primary">Arsitektur &amp; Perencanaan Wilayah</span>
+            <span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform duration-state-change shrink-0" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="pt-2 pb-3 flex flex-col gap-2">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Menyiapkan perancang ruang berkelanjutan, perencana tata kota, dan konsultan infrastruktur ramah iklim.
+            </p>
+            <div class="flex flex-wrap gap-2 text-primary">
+              <span data-design-text-token="label-md" class="font-body text-label-md tabular-nums">91% terserap dalam 6 bulan</span>
+              <span class="text-on-surface-variant">·</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md tabular-nums">38 biro arsitektur</span>
+            </div>
+          </div>
+        </details>
+
+        <details class="group py-3">
+          <summary class="flex items-center justify-between gap-2 cursor-pointer list-none py-1.5">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface group-hover:text-primary">Ekonomi Pembangunan &amp; Kebijakan Publik</span>
+            <span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform duration-state-change shrink-0" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="pt-2 pb-3 flex flex-col gap-2">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Berkarier di lembaga riset kebijakan, perbankan nasional, organisasi internasional, dan konsultansi strategi.
+            </p>
+            <div class="flex flex-wrap gap-2 text-primary">
+              <span data-design-text-token="label-md" class="font-body text-label-md tabular-nums">89% terserap dalam 6 bulan</span>
+              <span class="text-on-surface-variant">·</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md tabular-nums">42 institusi riset &amp; keuangan</span>
+            </div>
+          </div>
+        </details>
+
+        <details class="group py-3">
+          <summary class="flex items-center justify-between gap-2 cursor-pointer list-none py-1.5">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface group-hover:text-primary">Desain Komunikasi Visual</span>
+            <span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform duration-state-change shrink-0" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="pt-2 pb-3 flex flex-col gap-2">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Mencetak desainer produk digital, pengarah seni editorial, dan spesialis identitas jenama.
+            </p>
+            <div class="flex flex-wrap gap-2 text-primary">
+              <span data-design-text-token="label-md" class="font-body text-label-md tabular-nums">92% terserap dalam 6 bulan</span>
+              <span class="text-on-surface-variant">·</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md tabular-nums">51 studio kreatif</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 7. Fasilitas Berupa Galeri Geser -->
+    <section class="bg-surface-container border-y border-outline-variant py-12">
+      <div class="w-full max-w-[360px] mx-auto px-4">
+        <div class="flex items-end justify-between gap-3 mb-6">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-accent uppercase tracking-widest">Ruang &amp; Layanan</span>
+            <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Fasilitas Pusat Karier</h2>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button id="fac-prev" type="button" aria-label="Geser fasilitas ke kiri" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-low border border-outline-variant text-on-surface hover:bg-surface transition-colors">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_back</span>
+            </button>
+            <button id="fac-next" type="button" aria-label="Geser fasilitas ke kanan" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-low border border-outline-variant text-on-surface hover:bg-surface transition-colors">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="facility-track" class="flex overflow-x-auto snap-x snap-mandatory gap-4 no-scrollbar">
+          <figure class="min-w-[276px] snap-start flex flex-col gap-2.5">
+            <div class="aspect-[4/3] rounded-md overflow-hidden border border-outline-variant bg-surface-container-low">
+              <img src="../../images/facility_1.jpg" alt="Ruang Konseling Karier" class="w-full h-full object-cover">
+            </div>
+            <figcaption class="flex flex-col gap-1">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Ruang Konseling Privat</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Sesi konsultasi 1-on-1 untuk perencanaan karier dan tinjauan CV.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="min-w-[276px] snap-start flex flex-col gap-2.5">
+            <div class="aspect-[4/3] rounded-md overflow-hidden border border-outline-variant bg-surface-container-low">
+              <img src="../../images/facility_2.jpg" alt="Bilik Wawancara Daring" class="w-full h-full object-cover">
+            </div>
+            <figcaption class="flex flex-col gap-1">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Bilik Wawancara Kedap Suara</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Dilengkapi pencahayaan studio dan koneksi berkecepatan tinggi.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="min-w-[276px] snap-start flex flex-col gap-2.5">
+            <div class="aspect-[4/3] rounded-md overflow-hidden border border-outline-variant bg-surface-container-low">
+              <img src="../../images/facility_3.jpg" alt="Auditorium Seminar Karier" class="w-full h-full object-cover">
+            </div>
+            <figcaption class="flex flex-col gap-1">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Balai Seminar &amp; Rekrutmen</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Kapasitas 220 kursi untuk kuliah tamu industri dan lokakarya.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Testimoni Alumni -->
+    <section class="w-full max-w-[360px] mx-auto px-4 py-12">
+      <div class="flex flex-col gap-1 mb-6">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-accent uppercase tracking-widest">Suara Alumni</span>
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Cerita Perjalanan Mereka</h2>
+      </div>
+
+      <div class="flex flex-col gap-5">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+          <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface text-pretty">
+            “Simulasi wawancara dan masukan portofolio dari konselor Pusat Karier membuat saya jauh lebih tenang saat menghadapi proses seleksi di Jakarta.”
+          </p>
+          <div class="flex items-center gap-3 pt-3 border-t border-outline-variant">
+            <img src="../../images/alumni_1.jpg" alt="Nadia Permata" class="w-12 h-12 rounded-full object-cover border border-outline-variant shrink-0">
+            <div>
+              <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Nadia Permata, S.Ds.</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Product Designer · Angkatan 2022</p>
+            </div>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+          <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface text-pretty">
+            “Direktori alumni membantu saya menemukan mentor yang tepat di bidang energi terbarukan sebelum akhirnya bergabung penuh waktu.”
+          </p>
+          <div class="flex items-center gap-3 pt-3 border-t border-outline-variant">
+            <img src="../../images/alumni_2.jpg" alt="Bima Sakti" class="w-12 h-12 rounded-full object-cover border border-outline-variant shrink-0">
+            <div>
+              <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Bima Sakti, S.T.</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Systems Architect · Angkatan 2020</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Footer Hijau Berisi Tautan Sistem Informasi -->
+  <footer class="bg-primary text-on-primary pt-12 pb-8">
+    <div class="w-full max-w-[360px] mx-auto px-4 flex flex-col gap-8 pb-8 border-b border-on-primary/20">
+      <div class="flex flex-col gap-3">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">spa</span>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm">Pusat Karier &amp; Alumni Nusantara</span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/80">
+          Gedung Grha Cendekia Lantai 1, Jl. Pendidikan Raya No. 18, Yogyakarta. Senin–Jumat pukul 08.00–16.30 WIB.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <h3 data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest text-on-primary/70">Jelajahi Portal</h3>
+        <ul class="flex flex-col gap-2">
+          <li><a href="../daftar-lowongan/DaftarLowongan.html" class="font-body text-body-md hover:underline">Lowongan Kerja &amp; Magang</a></li>
+          <li><a href="../daftar-berita/DaftarBerita.html" class="font-body text-body-md hover:underline">Majalah &amp; Berita Karier</a></li>
+          <li><a href="../direktori-alumni/DirektoriAlumni.html" class="font-body text-body-md hover:underline">Direktori Alumni Nusantara</a></li>
+          <li><a href="../login-admin/LoginAdmin.html" class="font-body text-body-md hover:underline">Portal Pengelola (Admin)</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <h3 data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-widest text-on-primary/70">Sistem Informasi Terhubung</h3>
+        <ul class="flex flex-col gap-2">
+          <li><a href="#siakad" class="font-body text-body-md hover:underline inline-flex items-center gap-1.5">SIAKAD Nusantara <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span></a></li>
+          <li><a href="#tracer" class="font-body text-body-md hover:underline inline-flex items-center gap-1.5">Sistem Tracer Study Alumni <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span></a></li>
+          <li><a href="#perpus" class="font-body text-body-md hover:underline inline-flex items-center gap-1.5">Perpustakaan Digital &amp; Repositori <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span></a></li>
+          <li><a href="#mitra" class="font-body text-body-md hover:underline inline-flex items-center gap-1.5">Portal Kemitraan Industri <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="w-full max-w-[360px] mx-auto px-4 pt-6 flex flex-col gap-1.5 text-on-primary/70">
+      <p data-design-text-token="body-sm" class="font-body text-body-sm">© 2026 Pusat Karier dan Alumni Nusantara.</p>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm">karier@nusantara.ac.id · (0274) 550-219</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Hamburger menu toggle
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var menuDrawer = document.getElementById('mobile-nav-drawer');
+      var menuIcon = document.getElementById('mobile-menu-icon');
+
+      if (menuToggle && menuDrawer && menuIcon) {
+        menuToggle.addEventListener('click', function () {
+          var isHidden = menuDrawer.hasAttribute('hidden');
+          if (isHidden) {
+            menuDrawer.removeAttribute('hidden');
+            menuToggle.setAttribute('aria-expanded', 'true');
+            menuToggle.setAttribute('aria-label', 'Tutup menu navigasi');
+            menuIcon.textContent = 'close';
+          } else {
+            menuDrawer.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Buka menu navigasi');
+            menuIcon.textContent = 'menu';
+          }
+        });
+      }
+
+      // Hero arch slider
+      var slide1 = document.getElementById('hero-slide-1');
+      var slide2 = document.getElementById('hero-slide-2');
+      var caption = document.getElementById('hero-caption');
+      var prev = document.getElementById('hero-prev');
+      var next = document.getElementById('hero-next');
+      var idx = 0;
+      var captions = [
+        'Kolaborasi lintas disiplin di Ruang Karier Nusantara',
+        'Alumni Nusantara berkarya di studio desain terkemuka'
+      ];
+      function updateSlide() {
+        if (idx === 0) {
+          slide1.classList.remove('hidden');
+          slide2.classList.add('hidden');
+        } else {
+          slide1.classList.add('hidden');
+          slide2.classList.remove('hidden');
+        }
+        caption.textContent = captions[idx];
+      }
+      if (prev && next) {
+        prev.addEventListener('click', function () { idx = (idx + 1) % 2; updateSlide(); });
+        next.addEventListener('click', function () { idx = (idx + 1) % 2; updateSlide(); });
+      }
+
+      // Facility horizontal gallery buttons
+      var facTrack = document.getElementById('facility-track');
+      var facPrev = document.getElementById('fac-prev');
+      var facNext = document.getElementById('fac-next');
+      if (facTrack && facPrev && facNext) {
+        facPrev.addEventListener('click', function () {
+          facTrack.scrollBy({ left: -292, behavior: 'smooth' });
+        });
+        facNext.addEventListener('click', function () {
+          facTrack.scrollBy({ left: 292, behavior: 'smooth' });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
