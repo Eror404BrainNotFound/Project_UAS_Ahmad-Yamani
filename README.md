@@ -8,7 +8,11 @@ Proyek UAS mata kuliah Web oleh **Ahmad Yamani** (TI 3D, absen 24). Acuan kebutu
 
 ## Video Penjelasan
 
-_Video menyusul._
+
+
+https://github.com/user-attachments/assets/b68d37b9-0f4f-4b52-b463-1f7291a62bdf
+
+
 
 ## Tampilan Desain (Google Stitch)
 
